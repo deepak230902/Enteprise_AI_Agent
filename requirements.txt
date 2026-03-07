@@ -3,3 +3,5 @@ pypdf
 python-dotenv
 google-genai
 psycopg2-binary
+langchain
+langgraph
